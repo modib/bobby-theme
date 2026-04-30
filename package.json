@@ -1,0 +1,34 @@
+{
+  "name": "bobby",
+  "displayName": "Bobby",
+  "description": "A VSCode theme based on Aci color palette with vibrant neon colors on dark blue background",
+  "version": "1.0.0",
+  "publisher": "bobby",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Bobby",
+        "uiTheme": "vs-dark",
+        "path": "./themes/bobby-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/modib/bobby-theme"
+  },
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark",
+    "aci",
+    "neon"
+  ],
+  "license": "MIT"
+}

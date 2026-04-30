@@ -1,0 +1,7 @@
+.vscode/**
+.gitignore
+**/.eslintrc.json
+**/.markdownlint.json
+**/.npmignore
+**/tsconfig.json
+**/tslint.json
