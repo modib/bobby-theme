@@ -1,103 +1,71 @@
-# Bobby - A VSCode Theme
+# Bobby - A VS Code Theme
 
-A vibrant dark theme for Visual Studio Code based on the Aci color palette. Features neon colors on a deep blue background for a modern, eye-catching coding experience.
+Bobby is a dark VS Code color theme inspired by the Aci palette, designed for comfortable long coding sessions with muted backgrounds and balanced syntax highlights.
 
-## Colors
+## What’s Included
 
-- **Background**: `#0d1926` (Deep blue)
-- **Foreground**: `#b4e1fd` (Light blue)
-- **Pink**: `#ff0883`
-- **Green**: `#83ff08`
-- **Orange**: `#ff8308`
-- **Blue**: `#0883ff`
-- **Purple**: `#8308ff`
-- **Cyan**: `#08ff83`
+- Dark base with low-eye-strain UI elements
+- Solarized-inspired syntax highlighting for readability
+- Muted foreground colors with defined accent tones
+- Friendly support for common editors and file types
+
+## Current Version
+
+- `1.3.0` — Solarized Dark-inspired syntax colors with refined user-facing tones
 
 ## Installation
 
-1. Open **Extensions** sidebar in VS Code (`Ctrl+Shift+X` or `Cmd+Shift+X`)
+### From the Marketplace
+1. Open **Extensions** in VS Code (`Ctrl+Shift+X` / `Cmd+Shift+X`)
 2. Search for **Bobby**
 3. Click **Install**
-4. Go to **Code > Preferences > Color Theme** (`Ctrl+K Ctrl+T` or `Cmd+K Cmd+T`)
+4. Open **Color Theme** (`Ctrl+K Ctrl+T` / `Cmd+K Cmd+T`)
 5. Select **Bobby**
 
-## Screenshots
+### From VSIX
+1. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
+2. Run **Extensions: Install from VSIX...**
+3. Choose the `bobby-1.3.0.vsix` file
+4. Select **Bobby** from the theme list
 
-*Screenshots coming soon*
+## Theme Overview
+
+Bobby focuses on a calm dark background and readable text colors while keeping highlights distinct.
+
+- **Background**: dark, subtle shades for reduced glare
+- **Foreground**: soft light gray for text clarity
+- **Comments**: muted tone for low visual noise
+- **Keywords**: cool cyan for structure
+- **Strings**: teal for quick scanning
+- **Numbers**: warm yellow for visibility
+- **Types/Classes**: violet-blue for hierarchy
+- **Errors**: softened red for contrast without harshness
 
 ## Color Palette
 
-| Role | Color |
-|------|-------|
-| Background | ![#0d1926](https://via.placeholder.com/15/0d1926/000000?text=+) `#0d1926` |
-| Foreground/Text | ![#b4e1fd](https://via.placeholder.com/15/b4e1fd/000000?text=+) `#b4e1fd` |
-| Strings | ![#ff0883](https://via.placeholder.com/15/ff0883/000000?text=+) `#ff0883` |
-| Keywords | ![#08ff83](https://via.placeholder.com/15/08ff83/000000?text=+) `#08ff83` |
-| Functions | ![#83ff08](https://via.placeholder.com/15/83ff08/000000?text=+) `#83ff08` |
-| Variables | ![#8308ff](https://via.placeholder.com/15/8308ff/000000?text=+) `#8308ff` |
-| Types/Classes | ![#1e8eff](https://via.placeholder.com/15/1e8eff/000000?text=+) `#1e8eff` |
-| Numbers | ![#ff8308](https://via.placeholder.com/15/ff8308/000000?text=+) `#ff8308` |
-| Comments | ![#8e1eff](https://via.placeholder.com/15/8e1eff/000000?text=+) `#8e1eff` |
+| Role | Hex |
+|------|-----|
+| Background | `#0d1318` |
+| Text | `#839496` |
+| Cursor | `#268bd2` |
+| String | `#2aa198` |
+| Keyword | `#268bd2` |
+| Type / Class | `#6c71c4` |
+| Number / Constant | `#b58900` |
+| Comment | `#586e75` |
+| Error | `#dc322f` |
+| Accent | `#2aa198` |
 
-## Features
+## Usage Notes
 
-- Carefully selected colors for optimal readability
-- Support for common programming languages
-- Matching UI theme elements
-- Dark, easy-on-the-eyes background
+- Best suited for dark-themed workflows
+- Designed to balance contrast on OLED/LCD displays
+- Works well with JavaScript, TypeScript, Python, HTML, CSS, and Markdown
 
-## Based On
+## Need Developer Info?
 
-This theme is based on the [Aci theme](https://github.com/ziyenano/Guake-Color-Schemes/blob/master/themes/aci.theme) originally created for Guake terminal.
-
-## Development
-
-To test and modify the theme locally:
-
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/modib/bobby-theme.git
-   cd bobby-theme
-   ```
-
-2. Open the folder in Visual Studio Code.
-
-3. Press `F5` to launch a new **Extension Development Host** window.
-
-4. In the new window, open **Code > Preferences > Color Theme** (shortcut: `Ctrl+K Ctrl+T` on Windows/Linux, `Cmd+K Cmd+T` on macOS) and select **Bobby** to preview the theme.
-
-5. Make changes to `themes/bobby-color-theme.json` to adjust colors. Reload the Extension Development Host window to see updates.
-
-## Publishing
-
-### Prerequisites
-- [Node.js and npm](https://nodejs.org/) installed
-- [vsce](https://github.com/microsoft/vscode-vsce) (VSCode Extensions CLI) installed globally:
-  ```bash
-  npm install -g vsce
-  ```
-- A publisher account on the [VSCode Marketplace](https://marketplace.visualstudio.com/manage)
-- A Personal Access Token (PAT) with `Marketplace (manage)` scope, created at [dev.azure.com](https://dev.azure.com/)
-
-### Steps to Publish
-1. Update the version number in `package.json` following [Semantic Versioning](https://semver.org/).
-
-2. Package the extension into a `.vsix` file:
-   ```bash
-   vsce package
-   ```
-
-3. Publish to the VSCode Marketplace:
-   ```bash
-   vsce publish -p <your-personal-access-token>
-   ```
-
-4. (Optional) Create a release on GitHub with the generated `.vsix` file attached.
+Developer and build details are available in [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## License
 
-MIT - see [LICENSE](LICENSE) file for details.
-
-## Feedback
-
-If you have suggestions or find any issues, please file them on the [GitHub repository](https://github.com/modib/bobby-theme/issues).
+MIT — see [LICENSE](LICENSE).
